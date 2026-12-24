@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://duonghongtuan1983.github.io/duonghongtuan/sitemap.xml
